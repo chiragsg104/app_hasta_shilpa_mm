@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+build/
+out/
+target/
+local.properties
+apikey.properties
+*.iml
+
+backend/.env
+backend/data/
+
+android-app/build/
+android-app/.cxx/
